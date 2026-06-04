@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Message Important</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f7f7f7;
+    text-align:center;
+    padding-top:100px;
+}
+
+.box{
+    background:white;
+    max-width:600px;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.1);
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+#message{
+    display:none;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>⚠️ Décision importante détectée ⚠️</h1>
+
+<p>
+Cette page a été créée spécialement pour une personne
+qui est peut-être un peu en colère 😅
+</p>
+
+<button onclick="showMessage()">
+Cliquer ici
+</button>
+
+<div id="message">
+
+<h2>❤️ Message personnel ❤️</h2>
+
+<p>
+Avant de dire au revoir définitivement,
+je voulais juste te demander une chose :
+prendre une minute pour lire ceci.
+</p>
+
+<p>
+Peut-être que j'ai mal choisi mes mots,
+peut-être qu'on s'est mal compris,
+mais je trouve dommage qu'une histoire se termine
+sans une vraie discussion.
+</p>
+
+<p>
+Je ne te demande pas de me donner raison.
+Je te demande seulement une conversation honnête.
+</p>
+
+<p>
+🙂
+</p>
+
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
